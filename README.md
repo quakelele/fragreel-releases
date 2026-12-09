@@ -36,12 +36,20 @@
 
 ## Free / Premium
 
+FragReel Free covers the full workflow from finding or recording a moment to editing and exporting a finished MP4.
+
 | Feature | Free | Premium |
 | --- | :---: | :---: |
-| CS2 demo analysis and standard highlight export | ✓ | ✓ |
-| Screen recording and video editor | ✓ | ✓ |
-| Advanced demo export settings | — | ✓ |
-| Movie Maker Studio | — | ✓ |
+| Find CS2 highlights in local demos and choose a player | ✓ | ✓ |
+| Record selected highlights or all kills to MP4 | ✓ | ✓ |
+| Set demo export resolution, FPS, FOV and killfeed duration | ✓ | ✓ |
+| Record a window or monitor with optional microphone audio | ✓ | ✓ |
+| Trim, split and arrange clips on the timeline | ✓ | ✓ |
+| Crop the video frame by dragging its edges | ✓ | ✓ |
+| Adjust clip color and volume | ✓ | ✓ |
+| Export MP4 with three compression presets | ✓ | ✓ |
+| Advanced demo export settings (camera angles, flash reduction and clip merging) | — | ✓ |
+| Movie Maker Studio and HLAE render passes | — | ✓ |
 | Instant Replay | — | ✓ |
 
 ## Quick start
