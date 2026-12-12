@@ -16,12 +16,19 @@
   <img src="https://img.shields.io/badge/Windows-x64-34373B" alt="Windows x64">
 </p>
 
+<details align="center">
+<summary><b>Seeing a blue Windows warning?</b></summary>
+<p align="center">Click <b>More info → Run anyway</b>.<br>FragReel is not signed with a code signing certificate yet, so Windows does not recognize the publisher.<br>Download the installer only from this page.</p>
+</details>
+
 <p align="center"><img src="media/highlight-studio.webp" alt="FragReel Highlight Studio" width="1200"></p>
+
+<p align="center"><sub>The app interface is currently in Russian.</sub></p>
 
 ## Made for your next clip
 
 - **Highlight Studio** — Find multi-kill moments in local CS2 demos, choose a player and export selected highlights to MP4.
-- **Screen Recorder** — Record a game, window or monitor with source audio and an optional microphone.
+- **Screen Recorder** — Record a game window, any app or a monitor with source audio and an optional microphone.
 - **Video Editor** — Trim and arrange clips, adjust framing, color and audio, then export to MP4.
 - **Movie Maker Studio · Premium** — Choose camera angles, rename the player in the killfeed and export production packages with HLAE render passes.
 - **Instant Replay · Premium** — Save recent footage with audio using a global hotkey. The replay buffer keeps running after saving.
@@ -43,6 +50,7 @@ FragReel Free covers the full workflow from finding or recording a moment to edi
 | Find CS2 highlights in local demos and choose a player | ✓ | ✓ |
 | Record selected highlights or all kills to MP4 | ✓ | ✓ |
 | Set demo export resolution, FPS, FOV and killfeed duration | ✓ | ✓ |
+| Record demos with your own crosshair from a CS2 code | ✓ | ✓ |
 | Record a window or monitor with optional microphone audio | ✓ | ✓ |
 | Trim, split and arrange clips on the timeline | ✓ | ✓ |
 | Crop the video frame by dragging its edges | ✓ | ✓ |
@@ -52,23 +60,39 @@ FragReel Free covers the full workflow from finding or recording a moment to edi
 | Movie Maker Studio and HLAE render passes | — | ✓ |
 | Instant Replay | — | ✓ |
 
+<p align="center"><a href="https://t.me/quakelele"><img src="media/premium-en.webp" alt="Get Premium on Telegram" width="240"></a></p>
+
+<p align="center">Copy your device ID in <b>About → License and activation</b> and send it to <a href="https://t.me/quakelele">@quakelele</a>.<br>Import the <code>.lic</code> file you receive in the same place.</p>
+
 ## Quick start
 
-1. Download and run `FragReel-Setup.exe`.
-2. Open a local CS2 `.dem` in Highlight Studio or select a source in Screen Recorder.
-3. Bring your clips into Video Editor and export the finished cut as MP4.
+<p align="center">
+  <img src="media/start-1-en.webp" alt="1. Install: download and run FragReel-Setup.exe" width="270">
+  <img src="media/start-2-en.webp" alt="2. Find the moment: open a CS2 demo or record your screen" width="270">
+  <img src="media/start-3-en.webp" alt="3. Make the clip: edit it in Video Editor and export to MP4" width="270">
+</p>
 
-## System requirements
+## Before recording a demo
+
+<p align="center">
+  <img src="media/safe-1-en.webp" alt="1. Close CS2 and FACEIT. Exit FACEIT completely, including its anti-cheat" width="270">
+  <img src="media/safe-2-en.webp" alt="2. Record. FragReel opens CS2 with -insecure and closes it when recording ends" width="270">
+  <img src="media/safe-3-en.webp" alt="3. Play as usual. Close any CS2 window FragReel opened, then launch the game from Steam" width="270">
+</p>
+
+<p align="center"><sub>Only for recording from demos. Screen Recorder and Video Editor do not need this.</sub></p>
+
+<details>
+<summary><b>System requirements</b></summary>
 
 - 64-bit Windows. Screen recording requires Windows Graphics Capture.
 - For CS2 demo capture, install Counter-Strike 2 and sign in to Steam.
 - Available hardware encoders depend on your GPU and driver. FragReel lists the encoders that pass its local check.
 
-## License activation
+</details>
 
-Open **License and activation**, copy your device ID to request a license, and import the issued `.lic` file in the same dialog. The features available depend on the license.
-
-## Updates and SHA-256 verification
+<details>
+<summary><b>Updates and SHA-256 verification</b></summary>
 
 Open **About → Check for updates** to download and install the latest version from FragReel.
 
@@ -80,9 +104,11 @@ Get-FileHash .\FragReel-Setup.exe -Algorithm SHA256
 
 Compare the result with `SHA256SUMS.txt` from the same release.
 
+</details>
+
 ## Releases and support
 
-[Release history](https://github.com/quakelele/fragreel-releases/releases) · [Report an issue](https://github.com/quakelele/fragreel-releases/issues)
+[Release history](https://github.com/quakelele/fragreel-releases/releases) · [Report an issue](https://github.com/quakelele/fragreel-releases/issues) · [Telegram](https://t.me/quakelele)
 
 ---
 
