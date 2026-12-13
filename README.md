@@ -14,6 +14,7 @@
   <a href="https://github.com/quakelele/fragreel-releases/releases/latest"><img src="https://img.shields.io/github/v/release/quakelele/fragreel-releases?label=Release&amp;color=FF8A24" alt="Latest release"></a>
   <a href="https://github.com/quakelele/fragreel-releases/releases"><img src="https://img.shields.io/github/downloads/quakelele/fragreel-releases/total?label=Downloads&amp;color=FF8A24" alt="GitHub release downloads"></a>
   <img src="https://img.shields.io/badge/Windows-x64-34373B" alt="Windows x64">
+  <a href="https://www.youtube.com/@FragReelByQuakelele"><img src="https://img.shields.io/badge/YouTube-FragReel-FF8A24" alt="FragReel YouTube"></a>
 </p>
 
 <details align="center">
@@ -23,11 +24,9 @@
 
 <p align="center"><img src="media/highlight-studio.webp" alt="FragReel Highlight Studio" width="1200"></p>
 
-<p align="center"><sub>The app interface is currently in Russian.</sub></p>
-
 ## Made for your next clip
 
-- **Highlight Studio** — Find multi-kill moments in local CS2 demos, choose a player and export selected highlights to MP4.
+- **Highlight Studio** — Find multi-kill moments in local CS2 demos, choose a player and record their best moments or deaths to MP4. CS2 records with maximum graphics, then your own settings are restored.
 - **Screen Recorder** — Record a game window, any app or a monitor with source audio and an optional microphone.
 - **Video Editor** — Trim and arrange clips, adjust framing, color and audio, then export to MP4.
 - **Movie Maker Studio · Premium** — Choose camera angles, rename the player in the killfeed and export production packages with HLAE render passes.
@@ -49,6 +48,8 @@ FragReel Free covers the full workflow from finding or recording a moment to edi
 | --- | :---: | :---: |
 | Find CS2 highlights in local demos and choose a player | ✓ | ✓ |
 | Record selected highlights or all kills to MP4 | ✓ | ✓ |
+| Record a player's deaths and choose the time before and after | ✓ | ✓ |
+| Record demos with maximum CS2 graphics | ✓ | ✓ |
 | Set demo export resolution, FPS, FOV and killfeed duration | ✓ | ✓ |
 | Record demos with your own crosshair from a CS2 code | ✓ | ✓ |
 | Record a window or monitor with optional microphone audio | ✓ | ✓ |
@@ -108,7 +109,7 @@ Compare the result with `SHA256SUMS.txt` from the same release.
 
 ## Releases and support
 
-[Release history](https://github.com/quakelele/fragreel-releases/releases) · [Report an issue](https://github.com/quakelele/fragreel-releases/issues) · [Telegram](https://t.me/quakelele)
+[Release history](https://github.com/quakelele/fragreel-releases/releases) · [Report an issue](https://github.com/quakelele/fragreel-releases/issues) · [Telegram](https://t.me/quakelele) · [YouTube](https://www.youtube.com/@FragReelByQuakelele)
 
 ---
 

@@ -14,6 +14,7 @@
   <a href="https://github.com/quakelele/fragreel-releases/releases/latest"><img src="https://img.shields.io/github/v/release/quakelele/fragreel-releases?label=Release&amp;color=FF8A24" alt="Latest release"></a>
   <a href="https://github.com/quakelele/fragreel-releases/releases"><img src="https://img.shields.io/github/downloads/quakelele/fragreel-releases/total?label=Downloads&amp;color=FF8A24" alt="GitHub release downloads"></a>
   <img src="https://img.shields.io/badge/Windows-x64-34373B" alt="Windows x64">
+  <a href="https://www.youtube.com/@FragReelByQuakelele"><img src="https://img.shields.io/badge/YouTube-FragReel-FF8A24" alt="FragReel YouTube"></a>
 </p>
 
 <details align="center">
@@ -25,7 +26,7 @@
 
 ## Возможности
 
-- **Highlight Studio** — Находите серии убийств в локальных демозаписях CS2, выбирайте игрока и записывайте выбранные моменты в MP4.
+- **Highlight Studio** — Находите серии убийств в локальных демозаписях CS2, выбирайте игрока и записывайте его лучшие моменты или смерти в MP4. CS2 пишет ролик на максимальной графике, затем возвращаются ваши настройки.
 - **Screen Recorder** — Записывайте окно игры, любое приложение или монитор со звуком источника и микрофоном по выбору.
 - **Video Editor** — Обрезайте и расставляйте клипы, настраивайте кадрирование, цвет и звук, затем экспортируйте в MP4.
 - **Movie Maker Studio · Premium** — Выбирайте ракурсы камеры, меняйте ник игрока в киллфиде и экспортируйте пакеты с отдельными проходами HLAE.
@@ -47,6 +48,8 @@
 | --- | :---: | :---: |
 | Найти хайлайты в локальной демозаписи CS2 и выбрать игрока | ✓ | ✓ |
 | Записать выбранные хайлайты или все убийства в MP4 | ✓ | ✓ |
+| Записать смерти игрока и выбрать время до и после | ✓ | ✓ |
+| Записать демо на максимальной графике CS2 | ✓ | ✓ |
 | Настроить разрешение, FPS, FOV и длительность киллфида при экспорте демо | ✓ | ✓ |
 | Записать демо со своим прицелом по коду CS2 | ✓ | ✓ |
 | Записать окно или монитор со звуком и микрофоном по выбору | ✓ | ✓ |
@@ -106,7 +109,7 @@ Get-FileHash .\FragReel-Setup.exe -Algorithm SHA256
 
 ## Релизы и поддержка
 
-[История релизов](https://github.com/quakelele/fragreel-releases/releases) · [Сообщить о проблеме](https://github.com/quakelele/fragreel-releases/issues) · [Telegram](https://t.me/quakelele)
+[История релизов](https://github.com/quakelele/fragreel-releases/releases) · [Сообщить о проблеме](https://github.com/quakelele/fragreel-releases/issues) · [Telegram](https://t.me/quakelele) · [YouTube](https://www.youtube.com/@FragReelByQuakelele)
 
 ---
 
