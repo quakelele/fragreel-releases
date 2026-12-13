@@ -4,7 +4,7 @@
 
 <h1 align="center">PLAY. CAPTURE. CREATE.</h1>
 
-<p align="center">A Windows desktop studio for CS2 highlights, screen recording and clip editing.</p>
+<p align="center">A free Windows studio for CS2 highlights, screen recording and clip editing.</p>
 
 <p align="center">
   <a href="https://github.com/quakelele/fragreel-releases/releases/latest/download/FragReel-Setup.exe"><img src="media/download-windows.webp" alt="Download for Windows" width="240"></a>
@@ -42,24 +42,24 @@
 
 ## Free / Premium
 
-FragReel Free covers the full workflow from finding or recording a moment to editing and exporting a finished MP4.
+**FragReel is free.** Find or record a moment, edit it and export a finished MP4 without paying.<br>Premium adds the last three features in the table.
 
-| Feature | Free | Premium |
+| Feature | ✅ Free | ⭐ Premium |
 | --- | :---: | :---: |
-| Find CS2 highlights in local demos and choose a player | ✓ | ✓ |
-| Record selected highlights or all kills to MP4 | ✓ | ✓ |
-| Record a player's deaths and choose the time before and after | ✓ | ✓ |
-| Record demos with maximum CS2 graphics | ✓ | ✓ |
-| Set demo export resolution, FPS, FOV and killfeed duration | ✓ | ✓ |
-| Record demos with your own crosshair from a CS2 code | ✓ | ✓ |
-| Record a window or monitor with optional microphone audio | ✓ | ✓ |
-| Trim, split and arrange clips on the timeline | ✓ | ✓ |
-| Crop the video frame by dragging its edges | ✓ | ✓ |
-| Adjust clip color and volume | ✓ | ✓ |
-| Export MP4 with three compression presets | ✓ | ✓ |
-| Advanced demo export settings (camera angles, flash reduction and clip merging) | — | ✓ |
-| Movie Maker Studio and HLAE render passes | — | ✓ |
-| Instant Replay | — | ✓ |
+| Find CS2 highlights in local demos and choose a player | ✅ | ✅ |
+| Record selected highlights or all kills to MP4 | ✅ | ✅ |
+| Record a player's deaths and choose the time before and after | ✅ | ✅ |
+| Record demos with maximum CS2 graphics | ✅ | ✅ |
+| Set demo export resolution, FPS, FOV and killfeed duration | ✅ | ✅ |
+| Record demos with your own crosshair from a CS2 code | ✅ | ✅ |
+| Record a window or monitor with optional microphone audio | ✅ | ✅ |
+| Trim, split and arrange clips on the timeline | ✅ | ✅ |
+| Crop the video frame by dragging its edges | ✅ | ✅ |
+| Adjust clip color and volume | ✅ | ✅ |
+| Export MP4 with three compression presets | ✅ | ✅ |
+| Advanced demo export settings (camera angles, flash reduction and clip merging) | — | ✅ |
+| Movie Maker Studio and HLAE render passes | — | ✅ |
+| Instant Replay | — | ✅ |
 
 <p align="center"><a href="https://t.me/quakelele"><img src="media/premium-en.webp" alt="Get Premium on Telegram" width="240"></a></p>
 
