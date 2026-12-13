@@ -22,7 +22,7 @@
 <p align="center">Click <b>More info → Run anyway</b>.<br>FragReel is not signed with a code signing certificate yet, so Windows does not recognize the publisher.<br>Download the installer only from this page.</p>
 </details>
 
-<p align="center"><img src="media/highlight-studio.webp" alt="FragReel Highlight Studio" width="1200"></p>
+<p align="center"><img src="media/highlight-studio-en.webp" alt="FragReel Highlight Studio" width="1200"></p>
 
 ## Made for your next clip
 
@@ -36,9 +36,9 @@
 
 | Screen Recorder | Video Editor |
 | --- | --- |
-| [<img src="media/screen-recorder.webp" alt="Screen Recorder and Instant Replay" width="580">](media/screen-recorder.webp) | [<img src="media/video-editor.webp" alt="Video Editor timeline" width="580">](media/video-editor.webp) |
+| [<img src="media/screen-recorder-en.webp" alt="Screen Recorder and Instant Replay" width="580">](media/screen-recorder-en.webp) | [<img src="media/video-editor-en.webp" alt="Video Editor timeline" width="580">](media/video-editor-en.webp) |
 
-<p align="center"><a href="media/movie-maker.webp"><img src="media/movie-maker.webp" alt="Movie Maker Studio" width="1000"></a></p>
+<p align="center"><a href="media/movie-maker-en.webp"><img src="media/movie-maker-en.webp" alt="Movie Maker Studio" width="1000"></a></p>
 
 ## Free / Premium
 
