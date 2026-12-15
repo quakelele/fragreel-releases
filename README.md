@@ -32,6 +32,22 @@
 - **Movie Maker Studio · Premium** — Choose camera angles, rename the player in the killfeed and export production packages with HLAE render passes.
 - **Instant Replay · Premium** — Save recent footage with audio using a global hotkey. The replay buffer keeps running after saving.
 
+## How it works
+
+```text
+┌──────────────────┐         ┌──────────────────┐         ┌──────────────────┐
+│  Your CS2 demo   │  .dem   │    FragRewind    │  HLAE   │  CS2 on your PC  │
+│   (.dem file)    │ ──────> │  finds the best  │ ──────> │   records each   │
+│                  │         │     moments      │         │      moment      │
+└──────────────────┘         └──────────────────┘         └──────────────────┘
+                                                                   │
+                                                                   ▼
+                                                          MP4 → Video Editor
+                                                       → YouTube, Shorts, TikTok
+
+             Everything runs on your PC. No account, no uploads.
+```
+
 ## Gallery
 
 | Screen Recorder | Video Editor |
@@ -44,7 +60,7 @@
 
 **FragRewind is free.** Find or record a moment, edit it and export a finished MP4 without paying.<br>Premium adds the last three features in the table.
 
-| Feature | ✅ Free | ⭐ Premium |
+| Feature | Free | Premium |
 | --- | :---: | :---: |
 | Find CS2 highlights in local demos and choose a player | ✅ | ✅ |
 | Record selected highlights or all kills to MP4 | ✅ | ✅ |
