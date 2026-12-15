@@ -1,4 +1,4 @@
-<p align="center"><a href="https://github.com/quakelele/fragreel-releases"><img src="media/fragreel-hero.webp" alt="FragReel by Quakelele" width="1200"></a></p>
+<p align="center"><a href="https://github.com/quakelele/fragrewind-releases"><img src="media/fragrewind-hero.webp" alt="FragRewind by Quakelele" width="1200"></a></p>
 
 <p align="center"><a href="README.md">English</a> · <a href="README.ru.md">Русский</a></p>
 
@@ -7,22 +7,22 @@
 <p align="center">A free Windows studio for CS2 highlights, screen recording and clip editing.</p>
 
 <p align="center">
-  <a href="https://github.com/quakelele/fragreel-releases/releases/latest/download/FragReel-Setup.exe"><img src="media/download-windows.webp" alt="Download for Windows" width="240"></a>
+  <a href="https://github.com/quakelele/fragrewind-releases/releases/latest/download/FragReel-Setup.exe"><img src="media/download-windows.webp" alt="Download for Windows" width="240"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/quakelele/fragreel-releases/releases/latest"><img src="https://img.shields.io/github/v/release/quakelele/fragreel-releases?label=Release&amp;color=FF8A24" alt="Latest release"></a>
-  <a href="https://github.com/quakelele/fragreel-releases/releases"><img src="https://img.shields.io/github/downloads/quakelele/fragreel-releases/total?label=Downloads&amp;color=FF8A24" alt="GitHub release downloads"></a>
+  <a href="https://github.com/quakelele/fragrewind-releases/releases/latest"><img src="https://img.shields.io/github/v/release/quakelele/fragrewind-releases?label=Release&amp;color=FF8A24" alt="Latest release"></a>
+  <a href="https://github.com/quakelele/fragrewind-releases/releases"><img src="https://img.shields.io/github/downloads/quakelele/fragrewind-releases/total?label=Downloads&amp;color=FF8A24" alt="GitHub release downloads"></a>
   <img src="https://img.shields.io/badge/Windows-x64-34373B" alt="Windows x64">
-  <a href="https://www.youtube.com/@FragReelByQuakelele"><img src="https://img.shields.io/badge/YouTube-FragReel-FF8A24" alt="FragReel YouTube"></a>
+  <a href="https://www.youtube.com/@FragReelByQuakelele"><img src="https://img.shields.io/badge/YouTube-FragRewind-FF8A24" alt="FragRewind YouTube"></a>
 </p>
 
 <details align="center">
 <summary><b>Seeing a blue Windows warning?</b></summary>
-<p align="center">Click <b>More info → Run anyway</b>.<br>FragReel is not signed with a code signing certificate yet, so Windows does not recognize the publisher.<br>Download the installer only from this page.</p>
+<p align="center">Click <b>More info → Run anyway</b>.<br>FragRewind is not signed with a code signing certificate yet, so Windows does not recognize the publisher.<br>Download the installer only from this page.</p>
 </details>
 
-<p align="center"><img src="media/highlight-studio-en.webp" alt="FragReel Highlight Studio" width="1200"></p>
+<p align="center"><img src="media/highlight-studio-en.webp" alt="FragRewind Highlight Studio" width="1200"></p>
 
 ## Made for your next clip
 
@@ -42,7 +42,7 @@
 
 ## Free / Premium
 
-**FragReel is free.** Find or record a moment, edit it and export a finished MP4 without paying.<br>Premium adds the last three features in the table.
+**FragRewind is free.** Find or record a moment, edit it and export a finished MP4 without paying.<br>Premium adds the last three features in the table.
 
 | Feature | ✅ Free | ⭐ Premium |
 | --- | :---: | :---: |
@@ -68,7 +68,7 @@
 ## Quick start
 
 <p align="center">
-  <img src="media/start-1-en.webp" alt="1. Install: download and run FragReel-Setup.exe" width="270">
+  <img src="media/start-1-en.webp" alt="1. Install: download and run the installer" width="270">
   <img src="media/start-2-en.webp" alt="2. Find the moment: open a CS2 demo or record your screen" width="270">
   <img src="media/start-3-en.webp" alt="3. Make the clip: edit it in Video Editor and export to MP4" width="270">
 </p>
@@ -77,8 +77,8 @@
 
 <p align="center">
   <img src="media/safe-1-en.webp" alt="1. Close CS2 and FACEIT. Exit FACEIT completely, including its anti-cheat" width="270">
-  <img src="media/safe-2-en.webp" alt="2. Record. FragReel opens CS2 with -insecure and closes it when recording ends" width="270">
-  <img src="media/safe-3-en.webp" alt="3. Play as usual. Close any CS2 window FragReel opened, then launch the game from Steam" width="270">
+  <img src="media/safe-2-en.webp" alt="2. Record. FragRewind opens CS2 with -insecure and closes it when recording ends" width="270">
+  <img src="media/safe-3-en.webp" alt="3. Play as usual. Close any CS2 window FragRewind opened, then launch the game from Steam" width="270">
 </p>
 
 <p align="center"><sub>Only for recording from demos. Screen Recorder and Video Editor do not need this.</sub></p>
@@ -88,14 +88,14 @@
 
 - 64-bit Windows. Screen recording requires Windows Graphics Capture.
 - For CS2 demo capture, install Counter-Strike 2 and sign in to Steam.
-- Available hardware encoders depend on your GPU and driver. FragReel lists the encoders that pass its local check.
+- Available hardware encoders depend on your GPU and driver. FragRewind lists the encoders that pass its local check.
 
 </details>
 
 <details>
 <summary><b>Updates and SHA-256 verification</b></summary>
 
-Open **About → Check for updates** to download and install the latest version from FragReel.
+Open **About → Check for updates** to download and install the latest version from FragRewind.
 
 To verify a manually downloaded installer, open PowerShell in the download folder:
 
@@ -109,8 +109,8 @@ Compare the result with `SHA256SUMS.txt` from the same release.
 
 ## Releases and support
 
-[Release history](https://github.com/quakelele/fragreel-releases/releases) · [Report an issue](https://github.com/quakelele/fragreel-releases/issues) · [Telegram](https://t.me/quakelele) · [YouTube](https://www.youtube.com/@FragReelByQuakelele)
+[Release history](https://github.com/quakelele/fragrewind-releases/releases) · [Report an issue](https://github.com/quakelele/fragrewind-releases/issues) · [Telegram](https://t.me/quakelele) · [YouTube](https://www.youtube.com/@FragReelByQuakelele)
 
 ---
 
-<p align="center"><img src="media/fragreel-mark.webp" alt="FragReel" width="46"><br><strong>FragReel by Quakelele</strong></p>
+<p align="center"><img src="media/fragrewind-mark.webp" alt="FragRewind" width="46"><br><strong>FragRewind by Quakelele</strong></p>
