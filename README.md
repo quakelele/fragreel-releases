@@ -7,7 +7,7 @@
 <p align="center">A free Windows studio for CS2 highlights, screen recording and clip editing.</p>
 
 <p align="center">
-  <a href="https://github.com/quakelele/fragrewind-releases/releases/latest/download/FragReel-Setup.exe"><img src="media/download-windows.webp" alt="Download for Windows" width="240"></a>
+  <a href="https://github.com/quakelele/fragrewind-releases/releases/latest/download/FragRewind-Setup.exe"><img src="media/download-windows.webp" alt="Download for Windows" width="240"></a>
 </p>
 
 <p align="center">
@@ -116,7 +116,7 @@ Open **About → Check for updates** to download and install the latest version 
 To verify a manually downloaded installer, open PowerShell in the download folder:
 
 ```powershell
-Get-FileHash .\FragReel-Setup.exe -Algorithm SHA256
+Get-FileHash .\FragRewind-Setup.exe -Algorithm SHA256
 ```
 
 Compare the result with `SHA256SUMS.txt` from the same release.

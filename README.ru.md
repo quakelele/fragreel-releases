@@ -7,7 +7,7 @@
 <p align="center">Бесплатная студия для хайлайтов CS2, записи экрана и монтажа клипов на Windows.</p>
 
 <p align="center">
-  <a href="https://github.com/quakelele/fragrewind-releases/releases/latest/download/FragReel-Setup.exe"><img src="media/download-windows.webp" alt="Download for Windows" width="240"></a>
+  <a href="https://github.com/quakelele/fragrewind-releases/releases/latest/download/FragRewind-Setup.exe"><img src="media/download-windows.webp" alt="Download for Windows" width="240"></a>
 </p>
 
 <p align="center">
@@ -116,7 +116,7 @@
 Для проверки скачанного вручную установщика откройте PowerShell в папке загрузок:
 
 ```powershell
-Get-FileHash .\FragReel-Setup.exe -Algorithm SHA256
+Get-FileHash .\FragRewind-Setup.exe -Algorithm SHA256
 ```
 
 Сверьте результат с файлом `SHA256SUMS.txt` из того же релиза.
