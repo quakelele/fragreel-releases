@@ -117,58 +117,31 @@ For movie makers: camera angles, up to 300 FPS, your own killfeed nickname, HLAE
 
 **Everything a player needs is free.** You can find moments, set up the clip, record it, edit it and export MP4 without paying. Premium adds movie-making tools, and the money goes into FragRewind's development.
 
-<table>
-<tr>
-<th width="50%">Free</th>
-<th width="50%">Premium adds</th>
-</tr>
-<tr>
-<td valign="top">
-
-**Demos**
-- moments, clutches and deaths of a player
-- filters: Deagle, one-taps, single kills
-- a queue of up to 3 demos
-
-**Video**
-- up to 1440p and vertical 1080 × 1920
-- FPS, FOV, maximum graphics, X-ray
-- killfeed duration or hiding
-- full killfeed in 9:16
-- player's crosshair, custom code or standard
-- Round result or Kill counter HUD
-- your own nickname in the killfeed and the HUD plate
-- clutch plates
-
-**Screen recording and editing**
-- record a window or monitor with sound and microphone
-- video editor and MP4 export
-
-</td>
-<td valign="top">
-
-**Demos**
-- unlimited queue, whole folders
-
-**Video**
-- 4K and 2160 × 3840
-- recording without a HUD
-- Steam avatar in the plate
-- angles: reverse POV, GoPro on the shoulder and barrel, HLAE camera path
-- flash reduction
-- merging clips into one MP4
-
-**Screen recording**
-- Instant Replay on F8
-
-**Movie Maker Studio**
-- up to 300 FPS
-- HLAE passes: Alpha, Green Screen, depth and more
-- separate WAV audio
-
-</td>
-</tr>
-</table>
+| Feature | Free | Premium |
+| :--- | :---: | :---: |
+| **🎯 Demos** | | |
+| Moments, clutches and deaths of a player | ✅ | ✅ |
+| Filters: Deagle, one-taps, single kills | ✅ | ✅ |
+| Demo queue | up to 3 | ✅ unlimited, whole folders |
+| **🎬 Video** | | |
+| Up to 1440p and vertical 1080 × 1920 | ✅ | ✅ |
+| FPS, FOV, maximum graphics, X-ray | ✅ | ✅ |
+| Killfeed duration or hiding, full killfeed in 9:16 | ✅ | ✅ |
+| Player's crosshair, custom code or standard | ✅ | ✅ |
+| HUD: Round result or Kill counter, clutch plates | ✅ | ✅ |
+| Your own nickname in the killfeed and the HUD plate | ✅ | ✅ |
+| 4K and 2160 × 3840 | 🔒 | ✅ |
+| Recording without a HUD | 🔒 | ✅ |
+| Steam avatar in the HUD plate | 🔒 | ✅ |
+| Camera angles: reverse POV, GoPro, HLAE camera path | 🔒 | ✅ |
+| Flash reduction | 🔒 | ✅ |
+| Merging clips into one MP4 | 🔒 | ✅ |
+| **🖥️ Screen recording and editing** | | |
+| Record a window or monitor with sound and microphone | ✅ | ✅ |
+| Video editor and MP4 export | ✅ | ✅ |
+| Instant Replay on F8 | 🔒 | ✅ |
+| **🎥 Movie Maker Studio** | | |
+| Up to 300 FPS, HLAE passes (Alpha, Green Screen, depth and more), separate WAV audio | 🔒 | ✅ |
 
 <p align="center"><a href="https://t.me/quakelele"><img src="media/premium-en.webp" alt="Get Premium on Telegram" width="240"></a></p>
 
