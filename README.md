@@ -119,29 +119,28 @@ For movie makers: camera angles, up to 300 FPS, your own killfeed nickname, HLAE
 
 | Feature | Free | Premium |
 | :--- | :---: | :---: |
-| **🎯 Demos** | | |
-| Moments, clutches and deaths of a player | ✅ | ✅ |
+| Player's moments from 2K to ACE, with headshots | ✅ | ✅ |
+| Clutches with X-ray | ✅ | ✅ |
+| Player's deaths | ✅ | ✅ |
 | Filters: Deagle, one-taps, single kills | ✅ | ✅ |
-| Demo queue | up to 3 | ✅ unlimited, whole folders |
-| **🎬 Video** | | |
-| Up to 1440p and vertical 1080 × 1920 | ✅ | ✅ |
-| FPS, FOV, maximum graphics, X-ray | ✅ | ✅ |
-| Killfeed duration or hiding, full killfeed in 9:16 | ✅ | ✅ |
-| Player's crosshair, custom code or standard | ✅ | ✅ |
-| HUD: Round result or Kill counter, clutch plates | ✅ | ✅ |
+| Queue of up to 3 demos | ✅ | ✅ |
+| Up to 1440p, any FPS and FOV | ✅ | ✅ |
+| Vertical 1080 × 1920 with a full killfeed | ✅ | ✅ |
+| Maximum CS2 graphics | ✅ | ✅ |
+| Killfeed duration or hiding | ✅ | ✅ |
 | Your own nickname in the killfeed and the HUD plate | ✅ | ✅ |
+| HUD: Round result or Kill counter | ✅ | ✅ |
+| Clutch plates and bomb timer | ✅ | ✅ |
+| Crosshair: player's own, custom code or standard | ✅ | ✅ |
+| Screen recording of a window or monitor with sound and microphone | ✅ | ✅ |
+| Video editor: trim, framing, color, sound | ✅ | ✅ |
+| MP4 export | ✅ | ✅ |
+| Unlimited queue, whole folders | 🔒 | ✅ |
 | 4K and 2160 × 3840 | 🔒 | ✅ |
-| Recording without a HUD | 🔒 | ✅ |
-| Steam avatar in the HUD plate | 🔒 | ✅ |
-| Camera angles: reverse POV, GoPro, HLAE camera path | 🔒 | ✅ |
-| Flash reduction | 🔒 | ✅ |
-| Merging clips into one MP4 | 🔒 | ✅ |
-| **🖥️ Screen recording and editing** | | |
-| Record a window or monitor with sound and microphone | ✅ | ✅ |
-| Video editor and MP4 export | ✅ | ✅ |
+| Recording without a HUD, Steam avatar in the HUD plate | 🔒 | ✅ |
+| Flashbang reduction, merging clips into one MP4 | 🔒 | ✅ |
 | Instant Replay on F8 | 🔒 | ✅ |
-| **🎥 Movie Maker Studio** | | |
-| Up to 300 FPS, HLAE passes (Alpha, Green Screen, depth and more), separate WAV audio | 🔒 | ✅ |
+| Movie Maker Studio: camera angles, up to 300 FPS, HLAE passes, WAV audio | 🔒 | ✅ |
 
 <p align="center"><a href="https://t.me/quakelele"><img src="media/premium-en.webp" alt="Get Premium on Telegram" width="240"></a></p>
 
