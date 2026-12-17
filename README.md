@@ -4,7 +4,7 @@
 
 <h1 align="center">PLAY. CAPTURE. CREATE.</h1>
 
-<p align="center">A free Windows studio for CS2 highlights, screen recording and clip editing.</p>
+<p align="center">A free CS2 highlight studio for Windows.<br>You decide how your clip looks, and you don't depend on anyone.</p>
 
 <p align="center">
   <a href="https://github.com/quakelele/fragrewind-releases/releases/latest/download/FragRewind-Setup.exe"><img src="media/download-windows.webp" alt="Download for Windows" width="240"></a>
@@ -18,76 +18,90 @@
 </p>
 
 <details align="center">
-<summary><b>Seeing a blue Windows warning?</b></summary>
+<summary><b>Did Windows show a blue window?</b></summary>
 <p align="center">Click <b>More info → Run anyway</b>.<br>FragRewind is not signed with a code signing certificate yet, so Windows does not recognize the publisher.<br>Download the installer only from this page.</p>
 </details>
 
-<p align="center"><img src="media/highlight-studio-en.webp" alt="FragRewind Highlight Studio" width="1200"></p>
+<p align="center"><img src="media/demo-moments-en.webp" alt="A Dust II demo is open: three moments of the player are found, recording settings on the right" width="1200"></p>
 
-## Made for your next clip
+## Your highlight, your rules
 
-- **Highlight Studio** — Find multi-kill moments in local CS2 demos, choose a player and record their best moments or deaths to MP4. CS2 records with maximum graphics, then your own settings are restored.
-- **Screen Recorder** — Record a game window, any app or a monitor with source audio and an optional microphone.
-- **Video Editor** — Trim and arrange clips, adjust framing, color and audio, then export to MP4.
-- **Movie Maker Studio · Premium** — Choose camera angles, rename the player in the killfeed and export production packages with HLAE render passes.
-- **Instant Replay · Premium** — Save recent footage with audio using a global hotkey. The replay buffer keeps running after saving.
+Open a CS2 demo, and FragRewind finds the player's best moments. CS2 on your PC records them to MP4 the way you set it up:
 
-## How it works
+- use your own crosshair or the player's crosshair from the demo;
+- hide the killfeed or keep it on screen as long as you need;
+- turn on X-ray to see players through walls;
+- record vertical 9:16 video for Shorts and TikTok;
+- pick a HUD: round result or kill counter;
+- change the nickname in the killfeed and on the HUD plate;
+- record without a HUD or with your Steam avatar (Premium);
+- film your deaths from a GoPro camera on the shoulder or on the barrel (Premium);
+- reduce flashbangs (Premium).
 
-```text
-┌──────────────────┐         ┌──────────────────┐         ┌──────────────────┐
-│  Your CS2 demo   │  .dem   │    FragRewind    │  HLAE   │  CS2 on your PC  │
-│   (.dem file)    │ ──────> │  finds the best  │ ──────> │   records each   │
-│                  │         │     moments      │         │      moment      │
-└──────────────────┘         └──────────────────┘         └──────────────────┘
-                                                                   │
-                                                                   ▼
-                                                          MP4 → Video Editor
-                                                       → YouTube, Shorts, TikTok
+If you're new, three clicks and the built-in editor are enough to trim a clip. Movie makers get camera angles, HLAE passes, 4K and 2160 × 3840 vertical video.
 
-             Everything runs on your PC. No account, no uploads.
-```
+The essentials are free. Premium adds movie-making tools and funds FragRewind's development (see [Free and Premium](#free-and-premium)).
 
-## Gallery
+## What FragRewind does
 
-| Screen Recorder | Video Editor |
+### Highlights, clutches and deaths from a demo
+
+Pick a player, and FragRewind lists their moments from 2K to ACE, with weapons and headshots. Filters keep only Deagle kills, one-taps or single kills. Switch to **Clutches** to record rounds where the player was left alone against the enemy team, or to **Deaths** to record how the player died. Each mode keeps its own selection, and **Record** captures everything you selected in one go.
+
+| Clutches and HUD choice | Deaths and camera angles |
 | --- | --- |
-| [<img src="media/screen-recorder-en.webp" alt="Screen Recorder and Instant Replay" width="580">](media/screen-recorder-en.webp) | [<img src="media/video-editor-en.webp" alt="Video Editor timeline" width="580">](media/video-editor-en.webp) |
+| [<img src="media/demo-hud-en.webp" alt="Clutches mode and the HUD tab with plate variants" width="580">](media/demo-hud-en.webp) | [<img src="media/demo-deaths-en.webp" alt="Deaths mode and the Camera tab with GoPro angles" width="580">](media/demo-deaths-en.webp) |
 
-<p align="center"><a href="media/movie-maker-en.webp"><img src="media/movie-maker-en.webp" alt="Movie Maker Studio" width="1000"></a></p>
+### What the finished clip looks like
 
-## Free / Premium
+| Kill HUD | Clutch | 9:16 with a full killfeed |
+| --- | --- | --- |
+| [<img src="media/result-kills.webp" alt="Clip frame: plate with the player's nickname and a 3K count" width="380">](media/result-kills.webp) | [<img src="media/result-clutch.webp" alt="Clutch frame: CT 3 : T 1 plate at the top" width="380">](media/result-clutch.webp) | [<img src="media/result-portrait.webp" alt="Vertical 9:16 frame: full killfeed and the Kill counter HUD" width="200">](media/result-portrait.webp) |
 
-**FragRewind is free.** Find or record a moment, edit it and export a finished MP4 without paying.<br>Premium adds the last three features in the table.
+In vertical video, CS2 cuts off nicknames in the killfeed. FragRewind hides the game's killfeed and draws a full one after recording, with weapon icons from your CS2.
 
-| Feature | Free | Premium |
-| --- | :---: | :---: |
-| Find CS2 highlights in local demos and choose a player | ✅ | ✅ |
-| Record selected highlights or all kills to MP4 | ✅ | ✅ |
-| Record a player's deaths and choose the time before and after | ✅ | ✅ |
-| Record demos with maximum CS2 graphics | ✅ | ✅ |
-| Set demo export resolution, FPS, FOV and killfeed duration | ✅ | ✅ |
-| Record demos with your own crosshair from a CS2 code | ✅ | ✅ |
-| Record a window or monitor with optional microphone audio | ✅ | ✅ |
-| Trim, split and arrange clips on the timeline | ✅ | ✅ |
-| Crop the video frame by dragging its edges | ✅ | ✅ |
-| Adjust clip color and volume | ✅ | ✅ |
-| Export MP4 with three compression presets | ✅ | ✅ |
-| Advanced demo export settings (camera angles, flash reduction and clip merging) | — | ✅ |
-| Movie Maker Studio and HLAE render passes | — | ✅ |
-| Instant Replay | — | ✅ |
+### Demo queue
 
-<p align="center"><a href="https://t.me/quakelele"><img src="media/premium-en.webp" alt="Get Premium on Telegram" width="240"></a></p>
+Drop several .dem files onto the page or click **More demos**. **Player for all** picks one player in every demo, and **Select in the whole queue** selects moments everywhere at once. Each demo goes into its own "Map - Player" folder.
 
-<p align="center">Copy your device ID in <b>About → License and activation</b> and send it to <a href="https://t.me/quakelele">@quakelele</a>.<br>Import the <code>.lic</code> file you receive in the same place.</p>
+<p align="center"><a href="media/demo-queue-en.webp"><img src="media/demo-queue-en.webp" alt="A queue of four demos: the first one is expanded to show its moments; each shows map, player, clips and status" width="1000"></a></p>
 
-## Quick start
+### Crosshair
+
+In the **Crosshair** tab, choose **Player's own** (the crosshair from the demo), **Custom code** (a CS2 crosshair share code) or **Standard**.
+
+<p align="center"><a href="media/demo-crosshair-en.webp"><img src="media/demo-crosshair-en.webp" alt="The Crosshair tab with three crosshair options" width="507"></a></p>
+
+### Screen recording and Instant Replay
+
+Record a game window or a monitor with game sound and your microphone. **Ctrl+Shift+F9** starts and stops recording. Instant Replay keeps the last seconds in memory, and **F8** saves them as a clip. If you minimize the game or cover it with another window, that time is cut out of the recording.
+
+<p align="center"><a href="media/screen-recorder-en.webp"><img src="media/screen-recorder-en.webp" alt="Screen recording page: source, quality, sound, Instant Replay and output folder" width="1000"></a></p>
+
+> [!NOTE]
+> To record CS2, set the game's display mode to "Fullscreen Windowed". In regular fullscreen, the recording stops.
+
+### Video editor
+
+Add clips to the timeline, trim and reorder them, adjust framing, color and sound, and export to MP4. To send recorded highlights to the editor, click **Open in editor**.
+
+<p align="center"><a href="media/video-editor-en.webp"><img src="media/video-editor-en.webp" alt="Video editor: media, preview, clip settings and timeline" width="1000"></a></p>
+
+### Movie Maker Studio · Premium
+
+For movie makers: camera angles, up to 300 FPS, your own killfeed nickname, HLAE passes (Alpha, Green Screen, depth, world, weapons) in EXR or MOV, and separate WAV audio.
+
+<p align="center"><a href="media/movie-maker-en.webp"><img src="media/movie-maker-en.webp" alt="Movie Maker Studio: highlights, camera, output formats, HLAE passes and killfeed editor" width="1000"></a></p>
+
+## Get started
 
 <p align="center">
   <img src="media/start-1-en.webp" alt="1. Install: download and run the installer" width="270">
   <img src="media/start-2-en.webp" alt="2. Find the moment: open a CS2 demo or record your screen" width="270">
   <img src="media/start-3-en.webp" alt="3. Make the clip: edit it in Video Editor and export to MP4" width="270">
 </p>
+
+<p align="center"><b><a href="docs/guide.md">Step-by-step guide: from a demo to a finished clip</a></b></p>
 
 ## Before recording a demo
 
@@ -97,7 +111,68 @@
   <img src="media/safe-3-en.webp" alt="3. Play as usual. Close any CS2 window FragRewind opened, then launch the game from Steam" width="270">
 </p>
 
-<p align="center"><sub>Only for recording from demos. Screen Recorder and Video Editor do not need this.</sub></p>
+<p align="center"><sub>Only for recording from demos. Screen recording and the video editor don't need this.</sub></p>
+
+## Free and Premium
+
+**Everything a player needs is free.** You can find moments, set up the clip, record it, edit it and export MP4 without paying. Premium adds movie-making tools, and the money goes into FragRewind's development.
+
+<table>
+<tr>
+<th width="50%">Free</th>
+<th width="50%">Premium adds</th>
+</tr>
+<tr>
+<td valign="top">
+
+**Demos**
+- moments, clutches and deaths of a player
+- filters: Deagle, one-taps, single kills
+- a queue of up to 3 demos
+
+**Video**
+- up to 1440p and vertical 1080 × 1920
+- FPS, FOV, maximum graphics, X-ray
+- killfeed duration or hiding
+- full killfeed in 9:16
+- player's crosshair, custom code or standard
+- Round result or Kill counter HUD
+- your own nickname in the killfeed and the HUD plate
+- clutch plates
+
+**Screen recording and editing**
+- record a window or monitor with sound and microphone
+- video editor and MP4 export
+
+</td>
+<td valign="top">
+
+**Demos**
+- unlimited queue, whole folders
+
+**Video**
+- 4K and 2160 × 3840
+- recording without a HUD
+- Steam avatar in the plate
+- angles: reverse POV, GoPro on the shoulder and barrel, HLAE camera path
+- flash reduction
+- merging clips into one MP4
+
+**Screen recording**
+- Instant Replay on F8
+
+**Movie Maker Studio**
+- up to 300 FPS
+- HLAE passes: Alpha, Green Screen, depth and more
+- separate WAV audio
+
+</td>
+</tr>
+</table>
+
+<p align="center"><a href="https://t.me/quakelele"><img src="media/premium-en.webp" alt="Get Premium on Telegram" width="240"></a></p>
+
+<p align="center">Copy your device ID in <b>About → License and activation</b> and send it to <a href="https://t.me/quakelele">@quakelele</a>.<br>Import the <code>.lic</code> file you receive in the same place.</p>
 
 <details>
 <summary><b>System requirements</b></summary>
@@ -111,9 +186,9 @@
 <details>
 <summary><b>Updates and SHA-256 verification</b></summary>
 
-Open **About → Check for updates** to download and install the latest version from FragRewind.
+To download and install the latest version, open **About → Check for updates**.
 
-To verify a manually downloaded installer, open PowerShell in the download folder:
+To verify a manually downloaded installer, open PowerShell in the download folder and run the following command:
 
 ```powershell
 Get-FileHash .\FragRewind-Setup.exe -Algorithm SHA256
@@ -125,7 +200,7 @@ Compare the result with `SHA256SUMS.txt` from the same release.
 
 ## Releases and support
 
-[Release history](https://github.com/quakelele/fragrewind-releases/releases) · [Report an issue](https://github.com/quakelele/fragrewind-releases/issues) · [Telegram](https://t.me/quakelele) · [YouTube](https://www.youtube.com/@FragReelByQuakelele)
+[Release history](https://github.com/quakelele/fragrewind-releases/releases) · [Report a problem](https://github.com/quakelele/fragrewind-releases/issues) · [Telegram](https://t.me/quakelele) · [YouTube](https://www.youtube.com/@FragReelByQuakelele)
 
 ---
 

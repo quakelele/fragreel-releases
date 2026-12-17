@@ -4,17 +4,17 @@
 
 <h1 align="center">PLAY. CAPTURE. CREATE.</h1>
 
-<p align="center">Бесплатная студия для хайлайтов CS2, записи экрана и монтажа клипов на Windows.</p>
+<p align="center">Бесплатная студия хайлайтов CS2 для Windows.<br>Вы сами решаете, как выглядит ваш ролик, и ни от кого не зависите.</p>
 
 <p align="center">
-  <a href="https://github.com/quakelele/fragrewind-releases/releases/latest/download/FragRewind-Setup.exe"><img src="media/download-windows.webp" alt="Download for Windows" width="240"></a>
+  <a href="https://github.com/quakelele/fragrewind-releases/releases/latest/download/FragRewind-Setup.exe"><img src="media/download-windows.webp" alt="Скачать для Windows" width="240"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/quakelele/fragrewind-releases/releases/latest"><img src="https://img.shields.io/github/v/release/quakelele/fragrewind-releases?label=Release&amp;color=FF8A24" alt="Latest release"></a>
-  <a href="https://github.com/quakelele/fragrewind-releases/releases"><img src="https://img.shields.io/github/downloads/quakelele/fragrewind-releases/total?label=Downloads&amp;color=FF8A24" alt="GitHub release downloads"></a>
+  <a href="https://github.com/quakelele/fragrewind-releases/releases/latest"><img src="https://img.shields.io/github/v/release/quakelele/fragrewind-releases?label=Release&amp;color=FF8A24" alt="Последний релиз"></a>
+  <a href="https://github.com/quakelele/fragrewind-releases/releases"><img src="https://img.shields.io/github/downloads/quakelele/fragrewind-releases/total?label=Downloads&amp;color=FF8A24" alt="Загрузки"></a>
   <img src="https://img.shields.io/badge/Windows-x64-34373B" alt="Windows x64">
-  <a href="https://www.youtube.com/@FragReelByQuakelele"><img src="https://img.shields.io/badge/YouTube-FragRewind-FF8A24" alt="FragRewind YouTube"></a>
+  <a href="https://www.youtube.com/@FragReelByQuakelele"><img src="https://img.shields.io/badge/YouTube-FragRewind-FF8A24" alt="YouTube FragRewind"></a>
 </p>
 
 <details align="center">
@@ -22,72 +22,86 @@
 <p align="center">Нажмите <b>«Подробнее» → «Выполнить в любом случае»</b>.<br>FragRewind пока не подписан цифровым сертификатом, поэтому Windows не знает издателя.<br>Скачивайте установщик только с этой страницы.</p>
 </details>
 
-<p align="center"><img src="media/highlight-studio.webp" alt="Обработка демо в FragRewind" width="1200"></p>
+<p align="center"><img src="media/demo-moments-ru.webp" alt="Демка Dust II открыта: найдены три момента игрока, справа настройки записи" width="1200"></p>
 
-## Возможности
+## Ваш хайлайт, ваши правила
 
-- **Highlight Studio** — Находите серии убийств в локальных демозаписях CS2, выбирайте игрока и записывайте его лучшие моменты или смерти в MP4. CS2 пишет ролик на максимальной графике, затем возвращаются ваши настройки.
-- **Screen Recorder** — Записывайте окно игры, любое приложение или монитор со звуком источника и микрофоном по выбору.
-- **Video Editor** — Обрезайте и расставляйте клипы, настраивайте кадрирование, цвет и звук, затем экспортируйте в MP4.
-- **Movie Maker Studio · Premium** — Выбирайте ракурсы камеры, меняйте ник игрока в киллфиде и экспортируйте пакеты с отдельными проходами HLAE.
-- **Instant Replay · Premium** — Сохраняйте последние секунды видео со звуком глобальной горячей клавишей. После сохранения буфер продолжает работать.
+Откройте демку CS2, и FragRewind найдёт лучшие моменты игрока. CS2 на вашем ПК запишет их в MP4 так, как вы настроили:
 
-## Как это работает
+- поставите свой прицел или прицел игрока из демки;
+- скроете киллфид или оставите его на нужное время;
+- включите X-ray, чтобы игроков было видно сквозь стены;
+- запишете вертикальное видео 9:16 для Shorts и TikTok;
+- выберете HUD: итог раунда или счётчик убийств;
+- поменяете ник в киллфиде и на плашке HUD;
+- запишете ролик без HUD или с аватаркой из Steam (Premium);
+- снимете свои смерти с камеры GoPro на плече или на стволе (Premium);
+- ослабите вспышки (Premium).
 
-```text
-┌──────────────────┐         ┌──────────────────┐         ┌──────────────────┐
-│    Демка CS2     │  .dem   │    FragRewind    │  HLAE   │ CS2 на вашем ПК  │
-│   (файл .dem)    │ ──────> │  находит лучшие  │ ──────> │    записывает    │
-│                  │         │     моменты      │         │  каждый момент   │
-└──────────────────┘         └──────────────────┘         └──────────────────┘
-                                                                   │
-                                                                   ▼
-                                                          MP4 → Видеоредактор
-                                                       → YouTube, Shorts, TikTok
+Новичку хватит трёх кликов и встроенного редактора, чтобы подрезать клип. Мувимейкер получит ракурсы, проходы HLAE, 4K и вертикальное видео 2160 × 3840.
 
-        Всё работает на вашем ПК. Без аккаунта, ничего не загружается.
-```
+Главное бесплатно. Premium добавляет инструменты для мувимейкинга и помогает развивать FragRewind (см. [Free и Premium](#free-и-premium)).
 
-## Галерея
+## Что умеет FragRewind
 
-| Запись экрана | Видеоредактор |
+### Хайлайты, клатчи и смерти из демки
+
+Выберите игрока, и FragRewind покажет его моменты от 2K до ACE с оружием и хедшотами. Фильтры оставят только Deagle, ваншоты или одиночные убийства. Переключитесь на «Клатчи», чтобы записать раунды, где игрок остался один против всех, или на «Смерти», чтобы записать, как игрок погиб. Отметки в каждом режиме сохраняются, и «Записать» пишет всё отмеченное за один раз.
+
+| Клатчи и выбор HUD | Смерти и ракурсы камеры |
 | --- | --- |
-| [<img src="media/screen-recorder.webp" alt="Запись экрана и Instant Replay" width="580">](media/screen-recorder.webp) | [<img src="media/video-editor.webp" alt="Таймлайн видеоредактора" width="580">](media/video-editor.webp) |
+| [<img src="media/demo-hud-ru.webp" alt="Режим «Клатчи» и вкладка HUD с вариантами плашки" width="580">](media/demo-hud-ru.webp) | [<img src="media/demo-deaths-ru.webp" alt="Режим «Смерти» и вкладка «Камера» с ракурсами GoPro" width="580">](media/demo-deaths-ru.webp) |
 
-<p align="center"><a href="media/movie-maker.webp"><img src="media/movie-maker.webp" alt="Movie Maker Studio" width="1000"></a></p>
+### Так выглядит готовый ролик
 
-## Free / Premium
+| HUD фрагов | Клатч | 9:16 со своим киллфидом |
+| --- | --- | --- |
+| [<img src="media/result-kills.webp" alt="Кадр ролика: плашка с ником игрока и счётом 3K" width="380">](media/result-kills.webp) | [<img src="media/result-clutch.webp" alt="Кадр клатча: плашка CT 3 : T 1 наверху" width="380">](media/result-clutch.webp) | [<img src="media/result-portrait.webp" alt="Вертикальный кадр 9:16: полный киллфид и HUD «Счётчик киллов»" width="200">](media/result-portrait.webp) |
 
-**FragRewind бесплатный.** Найти или записать момент, смонтировать клип и сохранить готовый MP4 можно без оплаты.<br>Premium добавляет три последние функции из таблицы.
+В вертикальном видео CS2 обрезает ники в киллфиде. FragRewind скрывает киллфид игры и после записи рисует свой, полный, с иконками оружия из вашей CS2.
 
-| Возможность | Free | Premium |
-| --- | :---: | :---: |
-| Найти хайлайты в локальной демозаписи CS2 и выбрать игрока | ✅ | ✅ |
-| Записать выбранные хайлайты или все убийства в MP4 | ✅ | ✅ |
-| Записать смерти игрока и выбрать время до и после | ✅ | ✅ |
-| Записать демо на максимальной графике CS2 | ✅ | ✅ |
-| Настроить разрешение, FPS, FOV и длительность киллфида при экспорте демо | ✅ | ✅ |
-| Записать демо со своим прицелом по коду CS2 | ✅ | ✅ |
-| Записать окно или монитор со звуком и микрофоном по выбору | ✅ | ✅ |
-| Обрезать по времени, разрезать и переставлять клипы на таймлайне | ✅ | ✅ |
-| Обрезать края кадра мышью | ✅ | ✅ |
-| Настроить цвет и громкость клипа | ✅ | ✅ |
-| Экспортировать MP4 с одним из трёх режимов сжатия | ✅ | ✅ |
-| Расширенный экспорт демо (ракурсы, ослабление флешки и объединение клипов) | — | ✅ |
-| Movie Maker Studio и проходы HLAE | — | ✅ |
-| Instant Replay | — | ✅ |
+### Очередь демок
 
-<p align="center"><a href="https://t.me/quakelele"><img src="media/premium-ru.webp" alt="Получить Premium в Telegram" width="240"></a></p>
+Перетащите на страницу несколько файлов .dem или нажмите «+ Ещё демка». «Игрок для всех» выбирает одного игрока во всех демках, «Отметить во всей очереди» отмечает моменты сразу везде. Каждая демка пишется в свою папку «Карта - Игрок».
 
-<p align="center">Скопируйте ID устройства в <b>«О приложении» → «Лицензия и активация»</b> и отправьте его <a href="https://t.me/quakelele">@quakelele</a>.<br>Полученный файл <code>.lic</code> импортируйте там же.</p>
+<p align="center"><a href="media/demo-queue-ru.webp"><img src="media/demo-queue-ru.webp" alt="Очередь из четырёх демок: у первой раскрыт список её моментов, у каждой видны карта, игрок, клипы и статус" width="1000"></a></p>
 
-## Быстрый старт
+### Прицел
+
+Во вкладке «Прицел» выберите «Как у игрока» (прицел из демки), «Свой код» (код прицела CS2) или «Стандартный».
+
+<p align="center"><a href="media/demo-crosshair-ru.webp"><img src="media/demo-crosshair-ru.webp" alt="Вкладка «Прицел» с тремя вариантами прицела" width="507"></a></p>
+
+### Запись экрана и мгновенный повтор
+
+Записывайте окно игры или монитор со звуком игры и микрофоном. **Ctrl+Shift+F9** начинает и останавливает запись. Мгновенный повтор держит последние секунды в памяти, а **F8** сохраняет их в клип. Если вы свернули игру или закрыли её другим окном, это время вырезается из записи.
+
+<p align="center"><a href="media/screen-recorder-ru.webp"><img src="media/screen-recorder-ru.webp" alt="Страница «Запись экрана»: источник, качество, звук, мгновенный повтор и папка сохранения" width="1000"></a></p>
+
+> [!NOTE]
+> Для записи CS2 выберите в игре режим экрана «Полноэкранный в окне». В обычном полноэкранном режиме запись обрывается.
+
+### Видеоредактор
+
+Добавьте клипы на таймлайн, обрежьте и переставьте их, настройте кадр, цвет и звук и сохраните MP4. Записанные хайлайты открываются в редакторе кнопкой «Открыть в редакторе».
+
+<p align="center"><a href="media/video-editor.webp"><img src="media/video-editor.webp" alt="Видеоредактор: медиа, просмотр, настройки клипа и таймлайн" width="1000"></a></p>
+
+### Movie Maker Studio · Premium
+
+Для мувимейкеров: ракурсы камеры, FPS до 300, свой ник в киллфиде, проходы HLAE (Alpha, Green Screen, глубина, мир, оружие) в EXR или MOV и отдельный звук WAV.
+
+<p align="center"><a href="media/movie-maker-ru.webp"><img src="media/movie-maker-ru.webp" alt="Movie Maker Studio: хайлайты, камера, форматы вывода, проходы HLAE и редактор киллфида" width="1000"></a></p>
+
+## Как начать
 
 <p align="center">
   <img src="media/start-1-ru.webp" alt="1. Установите: скачайте и запустите установщик" width="270">
   <img src="media/start-2-ru.webp" alt="2. Найдите момент: откройте демо CS2 или запишите экран" width="270">
   <img src="media/start-3-ru.webp" alt="3. Соберите клип: смонтируйте в редакторе и сохраните в MP4" width="270">
 </p>
+
+<p align="center"><b><a href="docs/guide.ru.md">Подробный гайд: от демки до готового ролика</a></b></p>
 
 ## Перед записью демо
 
@@ -98,6 +112,67 @@
 </p>
 
 <p align="center"><sub>Только для записи из демо. Для записи экрана и видеоредактора это не нужно.</sub></p>
+
+## Free и Premium
+
+**Всё, что нужно игроку, бесплатно.** Найти моменты, настроить ролик, записать его, смонтировать и сохранить MP4 можно без оплаты. Premium добавляет инструменты для мувимейкинга, и на эти деньги развивается FragRewind.
+
+<table>
+<tr>
+<th width="50%">Бесплатно</th>
+<th width="50%">Premium добавляет</th>
+</tr>
+<tr>
+<td valign="top">
+
+**Демки**
+- моменты, клатчи и смерти игрока
+- фильтры: Deagle, ваншоты, одиночные
+- очередь до 3 демок
+
+**Видео**
+- до 1440p и вертикальное 1080 × 1920
+- FPS, FOV, максимальная графика, X-ray
+- длительность или скрытие киллфида
+- полный киллфид в 9:16
+- прицел игрока, свой код или стандартный
+- HUD «Итог раунда» или «Счётчик киллов»
+- свой ник в киллфиде и на плашке HUD
+- плашки клатча
+
+**Запись экрана и монтаж**
+- запись окна или монитора со звуком и микрофоном
+- видеоредактор и экспорт MP4
+
+</td>
+<td valign="top">
+
+**Демки**
+- очередь без лимита, целыми папками
+
+**Видео**
+- 4K и 2160 × 3840
+- запись без HUD
+- аватарка из Steam в плашке
+- ракурсы: обратный POV, GoPro на плече и на стволе, траектория HLAE
+- ослабление вспышки
+- сборка клипов в один MP4
+
+**Запись экрана**
+- мгновенный повтор по F8
+
+**Movie Maker Studio**
+- FPS до 300
+- проходы HLAE: Alpha, Green Screen, глубина и другие
+- отдельный звук WAV
+
+</td>
+</tr>
+</table>
+
+<p align="center"><a href="https://t.me/quakelele"><img src="media/premium-ru.webp" alt="Получить Premium в Telegram" width="240"></a></p>
+
+<p align="center">Скопируйте ID устройства в <b>«О приложении» → «Лицензия и активация»</b> и отправьте его <a href="https://t.me/quakelele">@quakelele</a>.<br>Полученный файл <code>.lic</code> импортируйте там же.</p>
 
 <details>
 <summary><b>Системные требования</b></summary>
@@ -111,9 +186,9 @@
 <details>
 <summary><b>Обновления и проверка SHA-256</b></summary>
 
-Откройте **«О приложении» → «Проверить обновления»**, чтобы загрузить и установить свежую версию из FragRewind.
+Чтобы загрузить и установить свежую версию, откройте **«О приложении» → «Проверить обновления»**.
 
-Для проверки скачанного вручную установщика откройте PowerShell в папке загрузок:
+Чтобы проверить скачанный вручную установщик, откройте PowerShell в папке загрузок и выполните команду:
 
 ```powershell
 Get-FileHash .\FragRewind-Setup.exe -Algorithm SHA256
